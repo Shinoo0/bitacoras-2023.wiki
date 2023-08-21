@@ -1,0 +1,7 @@
+Bitácora 1, semana 14-20 de Agosto.
+
+En esta primera actividad practica tuvimos que armar en equipo por primera vez un duckiebot, esto con el fin de poder empezar a comprender de mejor manera el como funcionan estos robots y verificar si todas las piezas de los robots funcionaban de forma correcta, para así poder evitar futuros inconvenientes. Para el armado de los duckiebots, se nos guio de forma detallada durante todo el proceso, para así evitar confusiones y daños en el material.
+
+Durante el armado del duckiebot presentamos mas de algún inconveniente, puesto que al momento de abrir la caja nos percatamos de que nos faltaba una de las piezas que sujetaba uno de los motores que movían las ruedas, sumado a que en un momento nos percatamos de que a uno de los motores se le había salido un cable por lo que tuvimos que pedir ayuda para que pudieran soldar el cable y así permitir el funcionamiento del duckiebot. Finalmente cuando teníamos el duckiebot completamente armado y ya estábamos comprobando que los componentes del robot funcionaran completamente bien, nos percatamos que una de las ruedas no se movía, por lo que tuvimos que cambiar uno de los componentes del duckiebot ya que este no funcionaba al 100%.
+
+De esta actividad rescato mi primer acercamiento con el armado de robots y la primera actividad con el equipo de trabajo.
