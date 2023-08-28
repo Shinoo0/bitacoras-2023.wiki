@@ -1,0 +1,7 @@
+Bitácora 2, semana 21-27 de Agosto
+
+En esta segunda actividad tuvimos una capacitación de Linux y ros, con el fin de ocupar estos en un futuro para mandarle ordenes al duckiebot y poder controlarlo de forma mas sencilla y dinámica. Para la actividad se nos solicitó que cada grupo dispusiera de un computador con Ubuntu y ROS instalado, para que así pudiéramos seguir mas fácilmente la capacitación y que pudiéramos retener de mejor manera la información, ya que en lo personal era mi primera vez trabajando con un lenguaje que no sea Python y podía resultar bastante pesado el no tener un dispositivo en el cual ir probando lo que se mostraba en la capacitación.
+
+Durante la capacitación no se presentaron inconvenientes, puesto que desde un inicio dispusimos de un computador con Ubuntu y ROS, el cual poseía una entrada para un cable LAN, cosa que atrasó a mas de algún grupo, puesto que en caso de no tener era necesario el conseguirse un adaptador.
+
+De esta actividad rescato mi primer acercamiento a Linux y ROS, junto al haber aprendido como se inician los duckiebots, junto al como poder editar cosas que vienen dentro de ellos como puede ser el nombre de la red wifi que permite conectar el duckiebot a un computador sin la necesidad del cable LAN, además de el haber tenido la oportunidad de darle unas pequeñas ordenes al duckiebot (hacerlo girar como un carrito de golf de un show mas)
