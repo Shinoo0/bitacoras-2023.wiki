@@ -1,0 +1,7 @@
+Bitácora 3, semana del 28 de Agosto 3 de Septiembre
+
+En esta tercera actividad tuvimos que programar el duckiebot de tal manera que pudiéramos controlarlo con un control de Xbox para así poder cumplir con el reto de completar una prueba de manejo el duckiebot. Al igual que la semana pasada, se nos solicitó que cada grupo llevara un computador que tuviera tanto Ubuntu como Ros instalados, en el cual pudiéramos editar con nuestro código un archivo en python que nos ayudara a programar de forma mas simple el duckiebot por medio de un Publisher y Subscriber, archivo que previamente fue forkeado al duckiebot para que las señales llegaran a este.
+
+Durante la capacitación presentamos mas de algún problema, desde diferencias en como plantear el método y botones que el duckiebot ocuparía para moverse, lo que llevó a un mal uso del tiempo dispuesto en la capacitación y a que al momento de iniciar las pruebas con el duckiebot este solo giraba hacia un lado.
+
+De esta actividad destaco varios aprendizajes como que al hacer ctrl z es posible recuperar lo que se archivó apretando fg, el que es mas facil dejar las cosas como algo simple en vez de complicarse la vida con cosas rebuscadas (cof cof coordenadas polares) y el haber podido conducir el duckiebot en la prueba de manejo cumpliendo la increible hazaña de hacerlo todo en reversa (yo frene antes del primer stop lo juro solo que nadie lo vio 🚬🚬).
