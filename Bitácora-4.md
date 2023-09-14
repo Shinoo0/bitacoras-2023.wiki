@@ -1,0 +1,7 @@
+Bitácora 4, semana 4-10 de Septiembre
+
+Para esta cuarta capacitación se nos dio una introducción a la visión computacional, con el fin de poder aplicar estos conocimientos para completar el desafío de esta capacitación, el cual consistió en poder lograr que la cámara del duckiebot identifique un inmigrante de duckietown (pato) al ser mostrado en cámara. Durante la capacitación se nos mostraron algunos ejemplos del uso de visión computacional hoy en día, además de aplicaciones de esto en duckietown, posteriormente se nos definió que es una imagen (un conjunto de pixeles ordenados como una matriz, que dependiendo de sus valores entrega un cierto color) junto con sus tipos, los espacios de colores RGB (o BGR) y HSV, la noción de mascara, ciertas operaciones como filtros, dilate y erode las cuales sirven para poder adecuar la imagen de tal manera que podamos rescatar lo que mas nos interesa de la imagen.
+
+Durante la capacitación presentamos mas de algún inconveniente, el primero fue una ausencia inicial de ROS en el computador que utilizábamos normalmente para trabajar, lo que derivó a que nos demoráramos un poco mas que otros grupos en empezar a programar el archivo del training package pues estábamos trabajando de forma dividida. El segundo inconveniente fue que para esta capacitación tuvimos menos tiempo que para capacitaciones previas, pues la noticia semanal partió despues que en semanas anteriores, lo que repercutió gravemente en la hora de inició de la actividad.
+
+De esta actividad rescato un primer acercamiento a la visión computacional
