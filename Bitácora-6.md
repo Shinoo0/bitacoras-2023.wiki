@@ -1,0 +1,7 @@
+Bitácora 6, semana 25 de Septiembre al 1 de Octubre.
+
+Para esta sexta capacitación empezamos con un nuevo concepto, el de la autonomía, el cuál se nos definió como "la capacidad de una entidad de reaccionar a un estimulo externo según sus propias reglas y componentes", junto con sus cinco niveles y sus tipos (serial, intercalada y paralela). Esto con el objetivo de cumplir con la meta de esta capacitación, la cuál consistió en implementar un sistema de autonomía de nivel 3, usando distintos nodos para poder crear un freno de emergencia que no permita que el duckiebot no avance y se active de forma automática cuando el robot esté a una cierta distancia de un habitante de duckietown.
+
+Durante la capacitación no alcanzamos a terminar la meta, ya que al no tener un computador propio con una versión de ROS partimos unos pocos minutos después que los demas grupos, a esto le sumamos que no estamos completamente acostumbrados con los comandos para abrir la cámara, crear un nodo, ver como funciona x nodo, etc, lo que nos hace perder un poco de tiempo en preguntarle a alguno de los encargados de las capacitaciones.
+
+De esta actividad rescato que pudimos dejar casi listo el programa, solo nos faltó un poco de tiempo para probar que funcionara y que pudimos tener una primera instancia para trabajar con robots con un cierto grado de autonomía
