@@ -1,0 +1,7 @@
+Bitacora 7, semana del 2 al 8 de Octubre
+
+Para esta séptima capacitación tuvimos una muy densa exposición sobre el concepto de machine learning y como este puede ser aplicado a problemas relacionados a la robótica, esto con el fin de poder aplicar machine learning en nuestros proyectos y así poder cumplir con la meta de la capacitación la cuál consistió en ocupar en nuestros duckiebots una red ya entrenada en la identificación de patos para poder identificar con una mejor precisión a los habitantes de duckietown. Además, en esta capacitación se nos presentaron los 10 proyectos a elegir para la fase final de las capacitaciones donde personalmente los que más me llamaron la atención fueron los de clasificación de aves dentro de humedales, el proyecto de DuckieTesla Reloaded y el de análisis de pose en actividades deportivas y trabajo (plot twist no me dieron ninguna de mis prioridades).
+
+Durante la capacitación solo destaco el pequeño inconveniente, el cual fue que al alargarse tanto la parte teórica de la capacitación no alcanzamos hacer la meta de la capacitación por temas de tiempo.
+
+De esta capacitación rescato esta introducción al machine learning aplicado de forma directa a la robótica, el cual pude vincular a contenidos previos a la capacitación, el cual fue el uso de redes neuronales durante el curso de Cálculo en Varias Variables (tuve PTSD al ver una red neuronal con capas)
