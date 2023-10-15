@@ -1,0 +1,7 @@
+Bitacora 8, semana del 9 al 15 de Octubre
+
+Para esta octava capacitación se nos presentaron los resultados las postulaciones a los distintos proyectos junto a los grupos de trabajo asociados a cada uno de estos proyectos, donde en lo personal me siento bastante conforme con mi nuevo grupo y un poco expectante con el proyecto que nos asignaron, que si bien no era de mis preferencias iniciales no me disgusta al completo pues me da la posibilidad de trabajar con la misma herramienta que trabaja una de mis preferencias, la cual viene a ser YOLO. Además, en esta capacitación pudimos realizar el desafió que quedo pendiente de la semana pasada el cual salió de forma bastante rápida y optima ya que era muy parecido a lo que llevábamos haciendo las ultimas 3-4 capacitaciones, junto con terminar las tareas que nos quedaron pendientes de las capacitaciones y el poder tener nuestra primera reunión como grupo. Para agregar, en esta capacitación nos tocó hacer el coffee break, que según yo salió bastante bien pues hubo bastante variedad de comida y no faltó comida.
+
+Durante la capacitación no presentamos problemas mas allá de un error que nadie del equipo habia visto 💀💀💀, hasta que llego el Nacho y nos dijo donde estaba (habiamos puesto la dirección del archivo desde el inició en vez de desde la carpeta en la que estábamos).
+
+De la actividad rescato un buen cierre de ciclo con el grupo inicial, donde a pesar de nuestras diferencias pudimos terminar bien las actividades con el duckiebot.
